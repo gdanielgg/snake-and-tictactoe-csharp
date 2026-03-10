@@ -6,7 +6,11 @@ This is my first project featuring GUI, developed in 2023, to learn OOP.
 
 ## Tic Tac Toe
 
-https://github.com/user-attachments/assets/42675899-8318-4b5b-9454-13dd7933e8d6
+
+
+https://github.com/user-attachments/assets/9c9078ae-4cc5-413e-96cf-f42415e90431
+
+
 
 
 ## Snake
